@@ -1,0 +1,1 @@
+{"name": "Звукова лабораторія — PDF", "short_name": "Звук PDF", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#edf4fa", "theme_color": "#155b98", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
